@@ -12,40 +12,40 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/vasyadolores/yarmarka-lilu-portfolio">
-        <img src="https://raw.githubusercontent.com/vasyadolores/yarmarka-lilu-portfolio/main/screenshots/analytics-desktop.png" alt="Yarmarka Lilu — аналитика" />
+      <a href="https://github.com/vasyadolores/yarmarka-lilu-case">
+        <img src="https://raw.githubusercontent.com/vasyadolores/yarmarka-lilu-case/main/screenshots/analytics-desktop.png" alt="Yarmarka Lilu — аналитика" />
       </a>
       <br />
-      <strong><a href="https://github.com/vasyadolores/yarmarka-lilu-portfolio">Yarmarka Lilu</a> — магазин одежды в телефоне</strong><br />
+      <strong><a href="https://github.com/vasyadolores/yarmarka-lilu-case">Yarmarka Lilu</a> — магазин одежды в телефоне</strong><br />
       <em>Python · aiogram · aiohttp · SQLite · React · VPS</em><br />
       Запущенная и поддерживаемая система учёта: Telegram-бот, Mini App и веб-панель. Остатки, продажи, возвраты, смены, зарплата, аналитика по 7 показателям и автоматический пересчёт склада и финансов при правке чека.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/vasyadolores/duet-portfolio">
-        <img src="https://raw.githubusercontent.com/vasyadolores/duet-portfolio/main/screenshots/overview.png" alt="Duet — рабочее пространство AI-агентов" />
+      <a href="https://github.com/vasyadolores/duet-case">
+        <img src="https://raw.githubusercontent.com/vasyadolores/duet-case/main/screenshots/overview.png" alt="Duet — рабочее пространство AI-агентов" />
       </a>
       <br />
-      <strong><a href="https://github.com/vasyadolores/duet-portfolio">Duet</a> — пространство для команды AI-агентов</strong><br />
+      <strong><a href="https://github.com/vasyadolores/duet-case">Duet</a> — пространство для команды AI-агентов</strong><br />
       <em>Electron · React · TypeScript · Node.js · Git · C#</em><br />
       Разрабатываю Windows-приложение для параллельной работы нужных нейросетей (Codex, Claude Code, Antigravity и других моделей по подписке или API) в отдельных Git worktree с обзором правок и контролем процессов.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/vasyadolores/shtrih-portfolio">
-        <img src="https://raw.githubusercontent.com/vasyadolores/shtrih-portfolio/main/screenshots/orders.png" alt="Штрих — единое окно маркетплейсов" />
+      <a href="https://github.com/vasyadolores/shtrih-case">
+        <img src="https://raw.githubusercontent.com/vasyadolores/shtrih-case/main/screenshots/orders.png" alt="Штрих — единое окно маркетплейсов" />
       </a>
       <br />
-      <strong><a href="https://github.com/vasyadolores/shtrih-portfolio">Штрих</a> — единое окно заказов маркетплейсов</strong><br />
+      <strong><a href="https://github.com/vasyadolores/shtrih-case">Штрих</a> — единое окно заказов маркетплейсов</strong><br />
       <em>Electron · React · TypeScript · Node.js · SQLite</em><br />
       Собрал локальное рабочее место для продавцов на Wildberries, Ozon и других площадках (на сменных адаптерах): общая лента заказов, групповая подготовка, поставки, защита от дублей и экспорт этикеток (PDF 58×40 мм, PNG, ZPL).
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/vasyadolores/privacy-guard-portfolio">
-        <img src="https://raw.githubusercontent.com/vasyadolores/privacy-guard-portfolio/main/screenshots/overview.png" alt="Privacy Guard — защищённое подключение Windows" />
+      <a href="https://github.com/vasyadolores/privacy-guard-case">
+        <img src="https://raw.githubusercontent.com/vasyadolores/privacy-guard-case/main/screenshots/overview.png" alt="Privacy Guard — защищённое подключение Windows" />
       </a>
       <br />
-      <strong><a href="https://github.com/vasyadolores/privacy-guard-portfolio">Privacy Guard</a> — защищённый вход на Windows</strong><br />
+      <strong><a href="https://github.com/vasyadolores/privacy-guard-case">Privacy Guard</a> — защищённый вход на Windows</strong><br />
       <em>C#/.NET · WFP · WireGuard · Hyper-V · React</em><br />
       Проектирую разделение рабочих и личных сессий и скрытие меток устройства (принцип антидетект-браузера). В сетевой части реализована и проверена в 11 лабораторных сценариях Windows-служба блокировки прямого трафика при обрыве VPN без утечек IP/DNS.
     </td>
